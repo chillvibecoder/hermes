@@ -1,0 +1,80 @@
+{
+  "find-skills": {
+    "archived_at": null,
+    "created_at": "2026-05-20T01:14:28.864807+00:00",
+    "created_by": null,
+    "last_patched_at": null,
+    "last_used_at": "2026-05-20T01:14:28.865386+00:00",
+    "last_viewed_at": "2026-05-20T01:14:28.864818+00:00",
+    "patch_count": 0,
+    "pinned": false,
+    "state": "active",
+    "use_count": 1,
+    "view_count": 1
+  },
+  "gws-shared": {
+    "archived_at": null,
+    "created_at": "2026-05-17T08:46:06.247362+00:00",
+    "created_by": null,
+    "last_patched_at": "2026-05-17T08:54:19.584354+00:00",
+    "last_used_at": "2026-05-17T08:46:06.248537+00:00",
+    "last_viewed_at": "2026-05-17T08:46:06.247371+00:00",
+    "patch_count": 1,
+    "pinned": false,
+    "state": "active",
+    "use_count": 1,
+    "view_count": 1
+  },
+  "gws-sheets-read": {
+    "archived_at": null,
+    "created_at": "2026-05-17T08:46:06.248090+00:00",
+    "created_by": null,
+    "last_patched_at": null,
+    "last_used_at": "2026-05-17T08:46:06.249016+00:00",
+    "last_viewed_at": "2026-05-17T08:46:06.248095+00:00",
+    "patch_count": 0,
+    "pinned": false,
+    "state": "active",
+    "use_count": 1,
+    "view_count": 1
+  },
+  "job-search": {
+    "archived_at": null,
+    "created_at": "2026-05-15T18:12:45.290449+00:00",
+    "created_by": "agent",
+    "last_patched_at": "2026-05-16T06:55:01.070893+00:00",
+    "last_used_at": "2026-05-20T01:10:52.758248+00:00",
+    "last_viewed_at": "2026-05-20T01:10:52.757690+00:00",
+    "patch_count": 15,
+    "pinned": false,
+    "state": "active",
+    "use_count": 11,
+    "view_count": 11
+  },
+  "threads-sentiment-monitor": {
+    "archived_at": null,
+    "created_at": "2026-05-23T08:00:40.695658+00:00",
+    "created_by": null,
+    "last_patched_at": "2026-05-23T14:51:57.383479+00:00",
+    "last_used_at": "2026-05-23T16:00:03.886612+00:00",
+    "last_viewed_at": "2026-05-23T15:10:45.543657+00:00",
+    "patch_count": 51,
+    "pinned": false,
+    "state": "active",
+    "use_count": 32,
+    "view_count": 24
+  },
+  "web-search-extraction": {
+    "archived_at": null,
+    "created_at": "2026-05-16T06:59:36.749761+00:00",
+    "created_by": "agent",
+    "last_patched_at": "2026-05-23T06:34:32.158045+00:00",
+    "last_used_at": "2026-05-23T06:40:59.292181+00:00",
+    "last_viewed_at": "2026-05-23T06:40:59.291321+00:00",
+    "patch_count": 2,
+    "pinned": false,
+    "state": "active",
+    "use_count": 7,
+    "view_count": 7
+  }
+}

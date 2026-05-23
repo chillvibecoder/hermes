@@ -1,0 +1,74 @@
+# Hermes configuration - sync only what's safe
+# Never commit secrets, API keys, or sensitive data
+
+# Environment and secrets
+.env
+*.env
+*/.env
+secrets.yaml
+*/secrets.yaml
+credentials.yaml
+*/credentials.yaml
+
+# State databases - can cause conflicts if synced
+state.db
+state.db-shm
+state.db-wal
+kanban.db
+sessions/
+*/sessions/
+
+# Cache and temporary data
+cache/
+*/cache/
+audio_cache/
+*/audio_cache/
+image_cache/
+*/image_cache/
+pastes/
+*/pastes/
+sandboxes/
+*/sandboxes/
+models_dev_cache.json
+ollama_cloud_models_cache.json
+
+# Logs
+logs/
+*/logs/
+*.log
+
+# PIDs and lock files
+*.pid
+*.lock
+*/.lock
+
+# Hermes specific runtime
+gateway_state.json
+gateway.pid
+gateway.lock
+channel_directory.json
+auth.json
+auth.lock
+.interrupt_debug.log
+.install_method
+.update_check
+.skills_prompt_snapshot.json
+.hermes_history
+
+# Plugins (if you develop them)
+plugins/
+*/plugins/
+
+# WhatsApp (may have device-specific data)
+whatsapp/
+*/whatsapp/
+
+# Keep empty directories
+!.gitignore
+# But ignore their contents
+/*
+!/skills/
+!/memories/
+!/memory/
+!/kanban/
+!/.gitignore
